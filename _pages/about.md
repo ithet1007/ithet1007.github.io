@@ -258,7 +258,7 @@ Tao He received his Ph.D. from the College of Computer Science at Sichuan Univer
 
 ## 🏅 荣誉
 
-- 2026年四川省科技进步一等奖
+- 2025年四川省科技进步一等奖
 
 ## 📋 Academic Services
 ### Academic Activity
@@ -281,6 +281,7 @@ Tao He received his Ph.D. from the College of Computer Science at Sichuan Univer
 - ICML
 - NeurIPS
 - AAAI
+- ICLR
 
 ## 👨‍🏫 Supervision
 ### Master Students
@@ -289,7 +290,7 @@ Tao He received his Ph.D. from the College of Computer Science at Sichuan Univer
 
 ### Undergraduate Students
 
-- 何旭冉，许天齐，赵一鸣，于宜辰，马鹏飞，朱雅诗
+- 何旭冉，许天齐，赵一鸣，于宜辰，马鹏飞，朱雅诗, 李雨婷
 
 ### Graduates
 
