@@ -124,6 +124,7 @@ Tao He received his Ph.D. from the College of Computer Science at Sichuan Univer
 <div class="publications" lang="en" markdown="1">
 
 ### Journal Publication
+- Tianqi Xu, Jun Wu, Junjie Hu, Jixiang Guo, Wei Liu, Lei Zhang, Zhang Yi, and **Tao He**\*. SaCTTA: Selective attention continual test-time adaptation for medical image segmentation. Neurocomputing (2026): 136087. [https://doi.org/10.1016/j.neucom.2026.136087](https://doi.org/10.1016/j.neucom.2026.136087)
 - Jianlong Xiong, Yiming Zhao, Lei Zhang, Zhang Yi, and **Tao He**\*. SDTTA: Semantic Dependent Test-Time Adaptation with Ordinary Differential Equation meta-networks. Knowledge-Based Systems (2026): 117318. [https://doi.org/10.1016/j.knosys.2026.117318]([https://doi.org/10.1016/j.knosys.2026.117318)
 - Chenzhong Wang, Jun Wu, Bo Gou, Jian Liu, **Tao He**, Lei Zhang, and Zhang Yi. Sketch-MVLD: General and Sparse One-Stage Medical Video Lesion Detection. IEEE Transactions on Emerging Topics in Computational Intelligence (2026). doi: [https://doi.org/10.1109/TETCI.2026.3738584](https://doi.org/10.1109/TETCI.2026.3738584).
 - Chaowen Yan, Kaishen Wang, Yong Wang, Jianlong Xiong, **Tao He**\*. Enhancing Oracle Bone Inscription Recognition via Multi-Scale Layer Attention. Information Science 759 (2026): 124083. [https://doi.org/10.1016/j.ins.2026.124083](https://doi.org/10.1016/j.ins.2026.124083)
